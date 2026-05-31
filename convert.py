@@ -43,6 +43,6 @@ ax,ay,az
 0.79,-0.20,0.21,
 """
 
-a = "dataGryscope.cvs"
+a = "dataGryscope.csv"
 
 conver(a=a, b=dataGryscope)
